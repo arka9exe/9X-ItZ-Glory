@@ -521,6 +521,9 @@ img[src*="logo.png"], img[src*="guild-emblem"]{display:block!important;width:100
                     </select></div>
             </div>
 
+            <div class="field" style="margin-top:10px"><label><i class="fa-solid fa-signature"></i><span>Bot Name Prefix (Max 6 chars)</span></label>
+                <input id="g-prefix" type="text" value="9X~ItZ" maxlength="6" placeholder="e.g. 9X~ItZ"></div>
+
             <div class="launch-footer">
                 <div class="lf-note"><i class="fa-solid fa-shield-halved"></i><span>Isolated 4-bot squads run independently in parallel.</span></div>
                 <div class="lf-cost">Cost: <span id="g-cost">4 credits</span></div>
@@ -1635,7 +1638,7 @@ async function launchGroup(){
     try{
         const r = await fetch("/api/user/start_guild", {
             method:"POST", headers:{"Content-Type":"application/json"},
-            body: JSON.stringify({guild_id: clan, count, region})
+            body: JSON.stringify({guild_id: clan, count, region, name_prefix: (document.getElementById("g-prefix").value || "9X~ItZ").trim() || "9X~ItZ"})
         });
         const d = await r.json();
         if(!d.ok){
