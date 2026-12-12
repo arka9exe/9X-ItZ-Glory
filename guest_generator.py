@@ -103,7 +103,7 @@ class Config:
 
     BRAND = "Developer Abir"
     PASSWORD_PREFIX = "ABIR"
-    NICK_PREFIX = "ᴀʙɪʀ"
+    NICK_PREFIX = "9X~ItZ"
 
 
 REGIONAL_IPS = {
@@ -539,10 +539,10 @@ SUPERSCRIPT_DIGITS = "⁰¹²³⁴⁵⁶⁷⁸⁹"
 
 def normalize_name_prefix(prefix: Optional[str]) -> str:
     cleaned = str(prefix or "").replace(" ", "").strip()[:6]
-    return cleaned if cleaned else "ᴀʙɪʀ"
+    return cleaned if cleaned else "9X~ItZ"
 
 
-def generate_random_name(prefix: str = "ᴀʙɪʀ") -> str:
+def generate_random_name(prefix: str = "9X~ItZ") -> str:
     base = normalize_name_prefix(prefix)
     suffix = "".join(random.choices(SUPERSCRIPT_DIGITS, k=5))
     return f"{base}{suffix}"
