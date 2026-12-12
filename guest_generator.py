@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-DEV ABIR GLORY — Fast & Stable Guest Account Generator, Bio Updater & Clan Join Helper
+9X~ItZ GLORY — Fast & Stable Guest Account Generator, Bio Updater & Clan Join Helper
 - Direct-IP Sequential Pacing & Debounced 429 Circuit Breaker (prevents strike multiplication)
 - Rotating HTTP/HTTPS proxy support (PROXY_URLS env or data/proxies.txt)
 - Dynamic OB version propagation + GetLoginData retry + detailed Clan Join diagnostics
@@ -101,8 +101,8 @@ class Config:
         "SAC": "es", "LK": "en", "VN": "vi", "BR": "pt", "NA": "en"
     }
 
-    BRAND = "Developer Abir"
-    PASSWORD_PREFIX = "ABIR"
+    BRAND = "9X~ItZ"
+    PASSWORD_PREFIX = "9XITZ"
     NICK_PREFIX = "9X~ItZ"
 
 
@@ -548,7 +548,7 @@ def generate_random_name(prefix: str = "9X~ItZ") -> str:
     return f"{base}{suffix}"
 
 
-PASSWORD_BASE = "ABIR_OFFICIAL_"
+PASSWORD_BASE = "9XITZ_OFFICIAL_"
 
 
 def generate_password() -> str:
@@ -1736,5 +1736,5 @@ class AccountGenerator:
         if not results and errs:
             cls.last_error = errs[-1]
             _emit(f"[DIAG] Upstream reason: {errs[-1]}")
-        _emit(f"Generated {len(results)}/{target_count} Developer Abir accounts successfully.")
+        _emit(f"Generated {len(results)}/{target_count} 9X~ItZ accounts successfully.")
         return results
