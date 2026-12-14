@@ -3,24 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b0c0a">
+<meta name="theme-color" content="#090607">
 <title>9X~ItZ GLORY • Live Indexer &amp; Control Center</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <style>
 :root{
-  --bg:#0b0c0a;--panel:#131411;--panel2:#0e0f0c;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.15);
-  --text:#f5f2eb;--dim:#9ca396;--muted:#6d7367;--gold:#e2c06d;--bone:#d6c7a1;--green:#34d399;--cyan:#4bd8d0;--amber:#fbbf24;--red:#f87171
+  --bg:#090607;--panel:#140c0e;--panel2:#0f090a;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.15);
+  --text:#f5f2eb;--dim:#9ca396;--muted:#6d7367;--gold:#ef4444;--bone:#f87171;--green:#34d399;--cyan:#4bd8d0;--amber:#fbbf24;--red:#f87171
 }
 *{box-sizing:border-box;margin:0;padding:0;font-family:Inter,Segoe UI,Arial,sans-serif}
-body{min-height:100vh;background:radial-gradient(ellipse at 12% 0%,rgba(226,192,109,.075),transparent 40%),radial-gradient(ellipse at 88% 12%,rgba(52,211,153,.055),transparent 36%),linear-gradient(160deg,#090a08,#11120e 52%,#0b0c0a);background-attachment:fixed;color:var(--text);font-size:13.5px;line-height:1.5}
+body{min-height:100vh;background:radial-gradient(ellipse at 12% 0%,rgba(239,68,68,.075),transparent 40%),radial-gradient(ellipse at 88% 12%,rgba(185,28,28,.10),transparent 36%),linear-gradient(160deg,#090a08,#12090b 52%,#090607);background-attachment:fixed;color:var(--text);font-size:13.5px;line-height:1.5}
 button,input,a{font:inherit}button{cursor:pointer}
 .wrap{max-width:1240px;margin:0 auto;padding:22px 18px 60px}
 
 /* Topbar */
 .top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-bottom:18px;margin-bottom:20px;border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:12px}
-.logo{width:46px;height:46px;border-radius:13px;border:1px solid rgba(226,192,109,.4);background:#0c0d0a;overflow:hidden;box-shadow:0 0 24px rgba(226,192,109,.15);flex-shrink:0}
+.logo{width:46px;height:46px;border-radius:13px;border:1px solid rgba(239,68,68,.4);background:#0c0d0a;overflow:hidden;box-shadow:0 0 24px rgba(239,68,68,.15);flex-shrink:0}
 .logo img{width:100%;height:100%;object-fit:contain;display:block}
 .brand-row{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
 .brand h1{font-size:18px;font-weight:900;letter-spacing:.5px;color:#fffbf4}
@@ -31,8 +31,8 @@ button,input,a{font:inherit}button{cursor:pointer}
 .brand p{color:var(--dim);font-size:11.5px;margin-top:2px}
 .actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .btn{border:1px solid var(--line2);border-radius:10px;background:#171814;color:var(--text);padding:8px 13px;font-size:12px;font-weight:750;display:inline-flex;align-items:center;gap:7px;text-decoration:none;transition:.18s}
-.btn:hover{border-color:rgba(226,192,109,.5);transform:translateY(-1px)}
-.btn.primary{background:linear-gradient(135deg,#fffbf4,#d6c7a1);color:#14140f;border-color:rgba(255,251,244,.8);font-weight:900}
+.btn:hover{border-color:rgba(239,68,68,.5);transform:translateY(-1px)}
+.btn.primary{background:linear-gradient(135deg,#fffbf4,#f87171);color:#14140f;border-color:rgba(255,251,244,.8);font-weight:900}
 .btn.danger{color:#fca5a5;border-color:rgba(248,113,113,.3)}
 .btn.small{padding:6px 10px;font-size:11px;border-radius:8px}
 
@@ -49,20 +49,20 @@ button,input,a{font:inherit}button{cursor:pointer}
 /* Guild Hero + Weekly Chart Section */
 .guild-analytics{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:14px;margin-bottom:18px}
 .panel{border:1px solid var(--line);border-radius:16px;padding:17px;background:linear-gradient(155deg,#161713,#10110e);box-shadow:0 18px 42px rgba(0,0,0,.4);min-width:0}
-.panel.gold-edge{border-color:rgba(226,192,109,.28)}
+.panel.gold-edge{border-color:rgba(239,68,68,.28)}
 .panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-bottom:12px;margin-bottom:13px;border-bottom:1px solid var(--line)}
 .panel-head h2{font-size:13px;font-weight:900;letter-spacing:.6px;text-transform:uppercase;color:#fffbf4;display:flex;align-items:center;gap:8px}
 .panel-head h2 i{color:var(--gold)}
 
 /* Guild Indexer Rows */
 .guild-indexer-list{display:grid;gap:10px}
-.gi-card{border:1px solid var(--line);border-radius:13px;padding:13px;background:#0e0f0c;transition:.2s}
-.gi-card:hover{border-color:rgba(226,192,109,.34)}
+.gi-card{border:1px solid var(--line);border-radius:13px;padding:13px;background:#0f090a;transition:.2s}
+.gi-card:hover{border-color:rgba(239,68,68,.34)}
 .gi-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .gi-left{display:flex;align-items:center;gap:11px;min-width:0}
-.gi-av{width:46px;height:46px;border-radius:11px;border:1px solid rgba(226,192,109,.38);background:#090a08;position:relative;overflow:hidden;flex-shrink:0}
+.gi-av{width:46px;height:46px;border-radius:11px;border:1px solid rgba(239,68,68,.38);background:#090a08;position:relative;overflow:hidden;flex-shrink:0}
 .gi-av img{width:100%;height:100%;object-fit:contain;display:block}
-.gi-av span{position:absolute;bottom:1px;right:1px;font:900 8px JetBrains Mono,monospace;padding:1px 4px;border-radius:4px;background:rgba(0,0,0,.85);color:var(--gold);border:1px solid rgba(226,192,109,.35)}
+.gi-av span{position:absolute;bottom:1px;right:1px;font:900 8px JetBrains Mono,monospace;padding:1px 4px;border-radius:4px;background:rgba(0,0,0,.85);color:var(--gold);border:1px solid rgba(239,68,68,.35)}
 .gi-name{font-size:15px;font-weight:900;color:#fffbf4;line-height:1.25}
 .gi-id{font:700 10.5px JetBrains Mono,monospace;color:var(--gold);margin-top:2px}
 .gi-meta{font-size:10px;color:var(--dim);margin-top:2px}
@@ -93,13 +93,13 @@ button,input,a{font:inherit}button{cursor:pointer}
 /* Main Content: Indexer Accounts + Activity Log */
 .content{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,.95fr);gap:14px}
 .filters{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.ftab{padding:5px 10px;border-radius:8px;background:#0e0f0c;border:1px solid var(--line);color:var(--dim);font-size:11px;font-weight:750}
-.ftab.active{background:rgba(226,192,109,.15);border-color:rgba(226,192,109,.45);color:var(--gold)}
-.search{width:min(220px,100%);background:#0b0c0a;border:1px solid var(--line2);border-radius:9px;color:var(--text);padding:7px 11px;outline:none;font-size:12px}
+.ftab{padding:5px 10px;border-radius:8px;background:#0f090a;border:1px solid var(--line);color:var(--dim);font-size:11px;font-weight:750}
+.ftab.active{background:rgba(239,68,68,.15);border-color:rgba(239,68,68,.45);color:var(--gold)}
+.search{width:min(220px,100%);background:#090607;border:1px solid var(--line2);border-radius:9px;color:var(--text);padding:7px 11px;outline:none;font-size:12px}
 .search:focus{border-color:var(--gold)}
 .account-list{display:grid;gap:10px}
-.account{border:1px solid var(--line);border-radius:13px;background:#0e0f0c;padding:13px;transition:.2s}
-.account:hover{border-color:rgba(226,192,109,.38);transform:translateY(-1px)}
+.account{border:1px solid var(--line);border-radius:13px;background:#0f090a;padding:13px;transition:.2s}
+.account:hover{border-color:rgba(239,68,68,.38);transform:translateY(-1px)}
 .acc-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
 .acc-name{font-size:14.5px;font-weight:900;color:#fffbf4}
 .acc-sub{font:700 10.5px JetBrains Mono,monospace;color:var(--gold);margin-top:2px}
@@ -112,7 +112,7 @@ button,input,a{font:inherit}button{cursor:pointer}
 .acc-stats{display:flex;flex-wrap:wrap;gap:8px 16px;color:var(--dim);font-size:11px;margin:10px 0}
 .acc-stats b{color:#fffbf4;font-family:JetBrains Mono,monospace}
 .bar{height:5px;border-radius:99px;background:#1a1b16;overflow:hidden}
-.bar span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#c89d3c,#e2c06d,#34d399);transition:width .5s}
+.bar span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#c89d3c,#ef4444,#34d399);transition:width .5s}
 .acc-actions{display:flex;gap:7px;margin-top:11px;flex-wrap:wrap}
 
 /* Logs */
@@ -436,19 +436,19 @@ function renderWeeklyChart(cInfo, fallbackGain, totalMatchesAll){
     </div>
     <div class="cbars">
       <div class="cbar-row"><span class="lbl">Started Was</span><div class="cbar-track"><div class="cbar-fill" style="width:${pInit}%;background:#565a4f"></div></div><span class="val">${initW.toLocaleString()}</span></div>
-      <div class="cbar-row"><span class="lbl">Current Weekly</span><div class="cbar-track"><div class="cbar-fill" style="width:${pNow}%;background:linear-gradient(90deg,#c89d3c,#e2c06d)"></div></div><span class="val">${shownNow.toLocaleString()}</span></div>
+      <div class="cbar-row"><span class="lbl">Current Weekly</span><div class="cbar-track"><div class="cbar-fill" style="width:${pNow}%;background:linear-gradient(90deg,#c89d3c,#ef4444)"></div></div><span class="val">${shownNow.toLocaleString()}</span></div>
       <div class="cbar-row"><span class="lbl">+Weekly Gain</span><div class="cbar-track"><div class="cbar-fill" style="width:${pGain}%;background:linear-gradient(90deg,#10b981,#34d399)"></div></div><span class="val" style="color:var(--green)">+${shownGain.toLocaleString()}</span></div>
     </div>
     <div class="chart-svg-box">
       <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
         <defs>
           <linearGradient id="idx-glory-grad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#e2c06d" stop-opacity="0.34"/>
+            <stop offset="0%" stop-color="#ef4444" stop-opacity="0.34"/>
             <stop offset="100%" stop-color="#34d399" stop-opacity="0.02"/>
           </linearGradient>
         </defs>
         <path d="${area}" fill="url(#idx-glory-grad)"/>
-        <path d="${line}" fill="none" stroke="#e2c06d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="${line}" fill="none" stroke="#ef4444" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
         <circle cx="${coords[coords.length-1][0]}" cy="${coords[coords.length-1][1]}" r="4.2" fill="#34d399"/>
       </svg>
       <div class="chart-foot">
@@ -644,5 +644,63 @@ load();
 setInterval(()=>{ if(document.visibilityState === "visible") load(); }, 2500);
 document.addEventListener("visibilitychange", ()=>{ if(document.visibilityState === "visible") load(); });
 </script>
+
+<style id="itz-pro-design">
+  .topbar{
+    background:rgba(14,7,9,.86)!important;
+    backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important;
+    border-bottom:1px solid rgba(239,68,68,.28)!important;
+    box-shadow:0 8px 30px rgba(0,0,0,.45)!important;
+  }
+  .tb-logo,.logo,.logo-box,.tb-ic,.lg-ic{
+    border:1.5px solid rgba(239,68,68,.55)!important;
+    box-shadow:0 0 18px rgba(239,68,68,.38)!important;
+  }
+  .tb-brand span,.brand h1 span{
+    background:linear-gradient(90deg,#ff6b6b,#ef4444,#fca5a5);
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  }
+  .card,.panel,.section-card,.stat-box,.buy-banner{
+    background:rgba(16,8,10,.80)!important;
+    backdrop-filter:blur(14px)!important;-webkit-backdrop-filter:blur(14px)!important;
+    border:1px solid rgba(239,68,68,.22)!important;
+    border-radius:18px!important;
+    box-shadow:0 14px 38px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.06)!important;
+  }
+  .field input,.field select,input,select{
+    background:rgba(9,4,5,.88)!important;
+    border:1px solid rgba(255,255,255,.12)!important;
+    border-radius:12px!important;
+    transition:border-color .2s,box-shadow .2s!important;
+  }
+  .field input:focus,.field select:focus,input:focus,select:focus{
+    border-color:#ef4444!important;
+    box-shadow:0 0 0 3px rgba(239,68,68,.22)!important;
+    outline:none!important;
+  }
+  .launch-btn,.btn-primary,.btn-gold,button[type="submit"]{
+    background:linear-gradient(135deg,#ef4444 0%,#b91c1c 100%)!important;
+    color:#fff!important;
+    border:1px solid rgba(255,160,160,.28)!important;
+    border-radius:14px!important;
+    box-shadow:0 8px 24px rgba(239,68,68,.38)!important;
+    font-weight:800!important;letter-spacing:.4px!important;
+    transition:transform .15s,box-shadow .2s!important;
+  }
+  .launch-btn:active,.btn-primary:active,button[type="submit"]:active{
+    transform:scale(.98)!important;
+  }
+  .bottom-nav,.bnav{
+    background:rgba(14,7,9,.90)!important;
+    backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important;
+    border-top:1px solid rgba(239,68,68,.26)!important;
+  }
+  /* Compact floating Telegram button on mobile so it never blocks Launch button */
+  .GUILD,.TOM,.tg-support{
+    right:12px!important;bottom:76px!important;
+    transform:scale(.84);transform-origin:bottom right;
+    box-shadow:0 8px 24px rgba(0,0,0,.55)!important;
+  }
+</style>
 </body>
 </html>
