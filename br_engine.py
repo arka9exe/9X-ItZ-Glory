@@ -5,7 +5,7 @@
 #  | |_| |  /  \ | |__|____| ___) |  _  | | || |___| |___| |_| |
 #   \___/  /_/\_\|_____|    |____/|_| |_|___|_____|_____|____/ 
 #
-# [ ENCRYPTED BY @ITZ_JAHID_X ]
+# [ ENCRYPTED BY @ITZ_ARKA_X ]
 #   Author / Lead  : JXE (@Itz_Jahid_X)
 #   Engine         : JXE-CRYPT v3.0 [MAXIMUM POLYMORPHIC]
 #   Protection     : Dynamic S-Box + 3-Pass 
