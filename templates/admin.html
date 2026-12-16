@@ -3,26 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>9X~ItZ GLORY — Admin &amp; Owner Panel</title>
+<title>DEV ARKA GLORY — Admin &amp; Owner Panel</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=JetBrains+Mono:wght@700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <style>
-:root{--bg:#080506;--card:#150c0e;--line:rgba(255,255,255,.11);--line2:rgba(255,255,255,.16);--gold:#f87171;--gold2:#fffbf4;--violet:#dc2626;--pink:#f87171;--green:#6ee7b7;--red:#fca5a5;--text:#fffbf4;--dim:#c4c0b3;--muted:#969284}
+:root{--bg:#080908;--card:#151612;--line:rgba(255,255,255,.11);--line2:rgba(255,255,255,.16);--gold:#d8cfbc;--gold2:#fffbf4;--violet:#a0a58a;--pink:#d8cfbc;--green:#6ee7b7;--red:#fca5a5;--text:#fffbf4;--dim:#c4c0b3;--muted:#969284}
 *{box-sizing:border-box;margin:0;padding:0;font-family:Inter,sans-serif}
 html{scroll-behavior:smooth;scroll-padding-top:92px}
 html,body{
   min-height:100vh;
   background:
-    radial-gradient(ellipse 68% 44% at 14% 4%, rgba(239,68,68,.12), transparent 55%),
-    radial-gradient(ellipse 56% 40% at 88% 12%, rgba(185,28,28,.12), transparent 55%),
-    linear-gradient(155deg, #070405 0%, #12090b 52%, #080506 100%);
+    radial-gradient(ellipse 68% 44% at 14% 4%, rgba(226,192,109,.12), transparent 55%),
+    radial-gradient(ellipse 56% 40% at 88% 12%, rgba(52,211,153,.09), transparent 55%),
+    linear-gradient(155deg, #070807 0%, #0d0e0b 52%, #080908 100%);
   background-attachment:fixed;
   color:var(--text);
   padding-bottom:40px;
 }
 body::before{
   content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
-  background-image:linear-gradient(rgba(248,113,113,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(248,113,113,.025) 1px,transparent 1px);
+  background-image:linear-gradient(rgba(216,207,188,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(216,207,188,.025) 1px,transparent 1px);
   background-size:36px 36px;
 }
 .shell{position:relative;z-index:1;max-width:1220px;margin:0 auto;padding:26px 28px 64px}
@@ -30,23 +30,23 @@ body::before{
 #login-screen{position:fixed;inset:0;z-index:5000;display:flex;align-items:center;justify-content:center;padding:20px;background:radial-gradient(ellipse at 50% 42%,rgba(86,84,73,.28),transparent 46%),rgba(10,11,8,.96);backdrop-filter:blur(20px)}
 .login-screen-inner{width:100%;max-width:430px}
 .login-card{width:100%;padding:34px 32px 30px;border-radius:24px;position:relative;overflow:hidden;animation:adminRise .55s cubic-bezier(.2,.8,.2,1) both}
-.login-card:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,#565449,#f87171,#fffbf4,transparent);opacity:.9}
+.login-card:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,#565449,#d8cfbc,#fffbf4,transparent);opacity:.9}
 .lg-head{display:flex;align-items:center;gap:12px;margin-bottom:26px}
-.lg-ic{width:54px;height:54px;border-radius:16px;background:#0c0d0a;border:1px solid rgba(255,251,244,.35);display:flex;align-items:center;justify-content:center;box-shadow:0 0 24px rgba(248,113,113,.18);overflow:hidden;flex:0 0 auto}
+.lg-ic{width:54px;height:54px;border-radius:16px;background:#0c0d0a;border:1px solid rgba(255,251,244,.35);display:flex;align-items:center;justify-content:center;box-shadow:0 0 24px rgba(216,207,188,.18);overflow:hidden;flex:0 0 auto}
 .lg-title{font-family:Orbitron,sans-serif;font-size:16px;font-weight:900;letter-spacing:1.4px;color:#fffbf4}
 .lg-sub{font-size:9px;color:#c4c0b3;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;margin-top:3px}
 .lg-field{position:relative;margin-bottom:12px}
 .lg-field i{position:absolute;left:16px;top:50%;transform:translateY(-50%);color:#858b7f;font-size:14px}
-.lg-field input{width:100%;height:48px;padding:0 48px 0 44px;border-radius:12px;border:1px solid rgba(248,113,113,.22);background:rgba(17,18,13,.82);color:#fffbf4;font-size:13px;outline:none;font-family:'JetBrains Mono',monospace;letter-spacing:1.1px}
-.lg-field input:focus{border-color:#f87171;box-shadow:0 0 0 3px rgba(248,113,113,.12)}
+.lg-field input{width:100%;height:48px;padding:0 48px 0 44px;border-radius:12px;border:1px solid rgba(216,207,188,.22);background:rgba(17,18,13,.82);color:#fffbf4;font-size:13px;outline:none;font-family:'JetBrains Mono',monospace;letter-spacing:1.1px}
+.lg-field input:focus{border-color:#d8cfbc;box-shadow:0 0 0 3px rgba(216,207,188,.12)}
 .password-toggle{position:absolute;right:9px;top:50%;transform:translateY(-50%);width:34px;height:34px;border:0;border-radius:9px;background:transparent;color:#c4c0b3;cursor:pointer}
-.password-toggle:hover{background:rgba(248,113,113,.1);color:#fffbf4}
-.lg-btn{width:100%;height:48px;border:0;border-radius:12px;cursor:pointer;font-size:11px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;color:#171811;background:linear-gradient(135deg,rgba(255,251,244,.9),rgba(248,113,113,.72));box-shadow:0 9px 26px rgba(248,113,113,.17);transition:.2s}
-.lg-btn:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 14px 34px rgba(220,38,38,.3)}
+.password-toggle:hover{background:rgba(216,207,188,.1);color:#fffbf4}
+.lg-btn{width:100%;height:48px;border:0;border-radius:12px;cursor:pointer;font-size:11px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;color:#171811;background:linear-gradient(135deg,rgba(255,251,244,.9),rgba(216,207,188,.72));box-shadow:0 9px 26px rgba(216,207,188,.17);transition:.2s}
+.lg-btn:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 14px 34px rgba(160,165,138,.3)}
 .lg-btn:disabled{opacity:.65;cursor:wait}
 .lg-err{min-height:16px;text-align:center;margin-top:10px;color:#e2aaa0;font-size:12px;font-weight:700}
 .login-note{display:flex;align-items:center;gap:8px;margin:14px 0 0;color:#c4c0b3;font-size:10px}
-.login-note i{color:#f87171}
+.login-note i{color:#d8cfbc}
 
 #admin-content{display:none}
 .topbar,.stat-box,.card,.login-card,.admin-nav{
@@ -58,15 +58,15 @@ body::before{
 }
 .topbar{position:sticky;top:12px;z-index:100;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:13px 16px;border-radius:18px;margin-bottom:18px}
 .tb-left{display:flex;align-items:center;gap:12px;min-width:0}
-.tb-ic{width:44px;height:44px;border-radius:14px;background:#0c0d0a;border:1px solid rgba(255,251,244,.35);display:flex;align-items:center;justify-content:center;box-shadow:0 0 24px rgba(248,113,113,.18);overflow:hidden;flex:0 0 auto}
+.tb-ic{width:44px;height:44px;border-radius:14px;background:#0c0d0a;border:1px solid rgba(255,251,244,.35);display:flex;align-items:center;justify-content:center;box-shadow:0 0 24px rgba(216,207,188,.18);overflow:hidden;flex:0 0 auto}
 .tb-name{font-family:Orbitron,sans-serif;font-size:15px;font-weight:900;letter-spacing:1.4px;color:#fffbf4;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .tb-sub{font-size:9px;color:#c4c0b3;letter-spacing:1.3px;text-transform:uppercase;font-weight:700;margin-top:3px}
 .tb-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.role-badge{font:800 9.5px JetBrains Mono,monospace;padding:3px 8px;border-radius:999px;letter-spacing:.8px;background:rgba(239,68,68,.15);border:1px solid rgba(239,68,68,.38);color:#ecd084}
+.role-badge{font:800 9.5px JetBrains Mono,monospace;padding:3px 8px;border-radius:999px;letter-spacing:.8px;background:rgba(226,192,109,.15);border:1px solid rgba(226,192,109,.38);color:#ecd084}
 .role-badge.owner{background:rgba(52,211,153,.15);border-color:rgba(52,211,153,.4);color:#6ee7b7}
 
 button,input[type="button"],input[type="submit"],a.btn{
-  background:linear-gradient(135deg,rgba(248,113,113,.13),rgba(86,84,73,.34));
+  background:linear-gradient(135deg,rgba(216,207,188,.13),rgba(86,84,73,.34));
   color:#fffbf4;border:1px solid rgba(255,251,244,.22);text-decoration:none;
   box-shadow:inset 0 1px 0 rgba(255,251,244,.12),0 8px 22px rgba(0,0,0,.18);
   transition:transform .22s ease,background .22s ease,border-color .22s ease,box-shadow .22s ease;
@@ -74,63 +74,63 @@ button,input[type="button"],input[type="submit"],a.btn{
 button:hover:not(:disabled),a.btn:hover{border-color:rgba(255,251,244,.43);transform:translateY(-1px)}
 .btn{padding:10px 14px;min-height:38px;border-radius:10px;font-size:11.5px;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
 .btn-danger{border-color:rgba(187,129,116,.38);color:#e8b2a5}
-.btn-gold{background:linear-gradient(135deg,rgba(255,251,244,.9),rgba(248,113,113,.72));color:#171811;border-color:rgba(255,251,244,.72)}
+.btn-gold{background:linear-gradient(135deg,rgba(255,251,244,.9),rgba(216,207,188,.72));color:#171811;border-color:rgba(255,251,244,.72)}
 .btn-violet{background:linear-gradient(135deg,rgba(86,84,73,.46),rgba(17,18,13,.62));color:#fffbf4}
 .btn-emerald{background:linear-gradient(135deg,#34d399,#10b981);color:#081611;border-color:rgba(110,231,183,.75)}
 
 .admin-intro{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;margin:22px 2px 16px}
-.intro-kicker{font-size:10px;font-weight:800;letter-spacing:1.7px;text-transform:uppercase;color:#f87171}
+.intro-kicker{font-size:10px;font-weight:800;letter-spacing:1.7px;text-transform:uppercase;color:#d8cfbc}
 .intro-title{font-size:clamp(22px,3vw,30px);font-weight:850;letter-spacing:-.8px;color:#fffbf4;margin-top:5px}
 .intro-copy{font-size:12px;color:#c4c0b3;margin-top:5px}
 .admin-tools{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
-.admin-search{width:min(300px,42vw);height:39px;padding:0 13px;border:1px solid rgba(248,113,113,.22);border-radius:11px;background:rgba(17,18,13,.82);color:#fffbf4;outline:none}
-.admin-search:focus{border-color:#f87171;box-shadow:0 0 0 3px rgba(248,113,113,.12)}
+.admin-search{width:min(300px,42vw);height:39px;padding:0 13px;border:1px solid rgba(216,207,188,.22);border-radius:11px;background:rgba(17,18,13,.82);color:#fffbf4;outline:none}
+.admin-search:focus{border-color:#d8cfbc;box-shadow:0 0 0 3px rgba(216,207,188,.12)}
 
 .admin-nav{position:sticky;top:82px;z-index:90;display:flex;gap:5px;overflow-x:auto;margin:0 0 17px;padding:7px;border-radius:14px;scrollbar-width:none}
 .admin-nav::-webkit-scrollbar{display:none}
 .admin-nav a{flex:0 0 auto;display:flex;align-items:center;gap:7px;min-height:42px;padding:9px 12px;border-radius:9px;color:#c4c0b3;text-decoration:none;font-size:11px;font-weight:750;transition:background .2s,color .2s,transform .2s}
-.admin-nav a i{width:25px;height:25px;display:grid;place-items:center;border-radius:8px;background:rgba(248,113,113,.1);font-size:11px;color:#f87171}
-.admin-nav a:hover,.admin-nav a.active{background:linear-gradient(100deg,rgba(86,84,73,.7),rgba(248,113,113,.1));color:#fffbf4;box-shadow:inset 2px 0 #f87171,0 0 20px rgba(248,113,113,.05)}
+.admin-nav a i{width:25px;height:25px;display:grid;place-items:center;border-radius:8px;background:rgba(216,207,188,.1);font-size:11px;color:#d8cfbc}
+.admin-nav a:hover,.admin-nav a.active{background:linear-gradient(100deg,rgba(86,84,73,.7),rgba(216,207,188,.1));color:#fffbf4;box-shadow:inset 2px 0 #d8cfbc,0 0 20px rgba(216,207,188,.05)}
 
 .adm-bulk-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:14px}
 button.adm-chip-btn{height:36px;padding:0 13px;border-radius:10px;font-size:11.5px;font-weight:750;display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.12);color:#eae6da;box-shadow:none;cursor:pointer}
-button.adm-chip-btn.gold{background:rgba(239,68,68,.12);border-color:rgba(239,68,68,.3);color:#ecd084}
+button.adm-chip-btn.gold{background:rgba(226,192,109,.12);border-color:rgba(226,192,109,.3);color:#ecd084}
 button.adm-chip-btn.emerald{background:rgba(52,211,153,.11);border-color:rgba(52,211,153,.28);color:#6ee7b7}
 button.adm-chip-btn.danger{background:rgba(248,113,113,.09);border-color:rgba(248,113,113,.28);color:#fca5a5}
 button.adm-chip-btn.active{background:linear-gradient(135deg,#ebd086,#cba040);color:#14120b;border-color:transparent}
 
 .stat-strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-bottom:16px}
 .stat-box{border-radius:16px;min-height:100px;padding:17px 18px;position:relative;overflow:hidden;animation:adminRise .45s both;transition:transform .22s,border-color .22s}
-.stat-box:hover{transform:translateY(-2px);border-color:rgba(248,113,113,.3)}
+.stat-box:hover{transform:translateY(-2px);border-color:rgba(216,207,188,.3)}
 .stat-box .lbl{font-size:10px;color:#c4c0b3;text-transform:uppercase;letter-spacing:1.1px;font-weight:800;margin-bottom:6px}
-.stat-box .val{font-family:'JetBrains Mono',monospace;font-size:clamp(20px,2.4vw,27px);font-weight:900;margin-top:10px;background:linear-gradient(100deg,#fffbf4,#f87171 75%,#aaa895);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat-box .val{font-family:'JetBrains Mono',monospace;font-size:clamp(20px,2.4vw,27px);font-weight:900;margin-top:10px;background:linear-gradient(100deg,#fffbf4,#d8cfbc 75%,#aaa895);-webkit-background-clip:text;background-clip:text;color:transparent}
 
 .owner-card{border-color:rgba(52,211,153,.35)!important;margin-bottom:16px}
 .owner-card .card-head{border-bottom-color:rgba(52,211,153,.18)}
 .owner-card .card-ic{background:rgba(52,211,153,.14);color:#6ee7b7}
 .owner-pill{margin-left:auto;font:800 9.5px JetBrains Mono,monospace;padding:3px 9px;border-radius:999px;background:rgba(52,211,153,.14);border:1px solid rgba(52,211,153,.35);color:#6ee7b7;letter-spacing:.7px}
 .preset-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:12px}
-button.preset-chip{height:30px;padding:0 11px;border-radius:8px;font:700 11px JetBrains Mono,monospace;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);color:#f87171;box-shadow:none;cursor:pointer}
+button.preset-chip{height:30px;padding:0 11px;border-radius:8px;font:700 11px JetBrains Mono,monospace;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);color:#d8cfbc;box-shadow:none;cursor:pointer}
 button.preset-chip:hover{border-color:rgba(52,211,153,.5);color:#6ee7b7}
 
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .card{border-radius:17px;overflow:hidden;min-width:0;scroll-margin-top:145px;transition:transform .22s,border-color .22s;animation:adminRise .5s both}
-.card:hover{border-color:rgba(248,113,113,.3)}
-.card-head{min-height:62px;padding:14px 18px;border-bottom:1px solid rgba(248,113,113,.13);display:flex;align-items:center;gap:10px}
-.card-ic{width:34px;height:34px;border-radius:11px;background:rgba(248,113,113,.13);color:#f87171;display:flex;align-items:center;justify-content:center;font-size:13px}
+.card:hover{border-color:rgba(216,207,188,.3)}
+.card-head{min-height:62px;padding:14px 18px;border-bottom:1px solid rgba(216,207,188,.13);display:flex;align-items:center;gap:10px}
+.card-ic{width:34px;height:34px;border-radius:11px;background:rgba(216,207,188,.13);color:#d8cfbc;display:flex;align-items:center;justify-content:center;font-size:13px}
 .card-title{font-size:13px;font-weight:800;color:#fffbf4}
 .card-body{padding:18px}
 .section-card{margin-top:17px;scroll-margin-top:145px}
 
 .field{margin-bottom:12px}
 .field label{display:block;font-size:10px;color:#c2beaf;font-weight:800;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px}
-.field input,.field textarea{width:100%;min-height:43px;padding:12px 14px;border-radius:11px;border:1px solid rgba(248,113,113,.22);background:rgba(17,18,13,.82);color:#fffbf4;font-size:13px;outline:none;font-family:Inter,sans-serif}
-.field input:focus,.field textarea:focus{border-color:#f87171;box-shadow:0 0 0 3px rgba(248,113,113,.12)}
+.field input,.field textarea{width:100%;min-height:43px;padding:12px 14px;border-radius:11px;border:1px solid rgba(216,207,188,.22);background:rgba(17,18,13,.82);color:#fffbf4;font-size:13px;outline:none;font-family:Inter,sans-serif}
+.field input:focus,.field textarea:focus{border-color:#d8cfbc;box-shadow:0 0 0 3px rgba(216,207,188,.12)}
 .field textarea{resize:vertical;min-height:96px}
 .eng-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
 
-.info{padding:10px 12px;border-radius:11px;background:rgba(86,84,73,.22);border:1px solid rgba(248,113,113,.2);color:#ded9cb;font-size:11px;line-height:1.6;margin-bottom:12px;display:flex;gap:8px}
-.info i{color:#f87171;margin-top:2px}
+.info{padding:10px 12px;border-radius:11px;background:rgba(86,84,73,.22);border:1px solid rgba(216,207,188,.2);color:#ded9cb;font-size:11px;line-height:1.6;margin-bottom:12px;display:flex;gap:8px}
+.info i{color:#d8cfbc;margin-top:2px}
 
 .msg{margin-top:12px;padding:11px 13px;border-radius:10px;font-size:12px;font-weight:700;display:none}
 .msg.ok{background:rgba(34,197,94,.08);border:1px solid rgba(34,197,94,.3);color:#4ade80;display:block}
@@ -147,14 +147,14 @@ button.preset-chip:hover{border-color:rgba(52,211,153,.5);color:#6ee7b7}
 .row-meta{display:flex;gap:12px;font-size:10px;color:#c4c0b3;margin-top:4px;flex-wrap:wrap}
 .row-meta b{color:#e5decc}
 .row-meta .used{color:var(--red)}
-.copy{padding:6px 10px;border-radius:7px;background:rgba(86,84,73,.38);border:1px solid rgba(248,113,113,.2);color:#fffbf4;font-size:10px;font-weight:800;cursor:pointer}
-.copy:hover{border-color:#f87171}
+.copy{padding:6px 10px;border-radius:7px;background:rgba(86,84,73,.38);border:1px solid rgba(216,207,188,.2);color:#fffbf4;font-size:10px;font-weight:800;cursor:pointer}
+.copy:hover{border-color:#d8cfbc}
 .user-name{font-size:13px;font-weight:800;color:#fffbf4}
 .user-meta{font-size:10px;color:#c4c0b3;margin-top:4px}
 
 .adm-acts{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 button.adm-sm{height:29px;min-height:29px;padding:0 9px;border-radius:8px;font-size:10.5px;font-weight:750;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#e5e2d7;box-shadow:none;display:inline-flex;align-items:center;gap:4px;cursor:pointer}
-button.adm-sm.gold{background:rgba(239,68,68,.12);border-color:rgba(239,68,68,.28);color:#ecd084}
+button.adm-sm.gold{background:rgba(226,192,109,.12);border-color:rgba(226,192,109,.28);color:#ecd084}
 button.adm-sm.danger{background:rgba(248,113,113,.1);border-color:rgba(248,113,113,.28);color:#fca5a5}
 
 .adm-log-row{font:500 11px/1.45 JetBrains Mono,monospace;padding:6px 10px;border-radius:8px;background:rgba(255,255,255,.025);border:1px solid rgba(255,255,255,.06);color:#cbd1c5;margin-bottom:5px;word-break:break-word}
@@ -164,20 +164,20 @@ button.adm-sm.danger{background:rgba(248,113,113,.1);border-color:rgba(248,113,1
 .adm-log-t{color:#787e72;margin-right:8px}
 
 .empty{text-align:center;padding:36px 16px;color:#b8b5a9;font-size:12px}
-.empty i{font-size:32px;color:#dc2626;display:block;margin-bottom:10px}
+.empty i{font-size:32px;color:#a0a58a;display:block;margin-bottom:10px}
 
 .toast-wrap{position:fixed;top:14px;right:14px;z-index:9999;display:flex;flex-direction:column;gap:8px}
-.toast{padding:12px 16px;border-radius:12px;background:rgba(33,34,28,.97);border:1px solid rgba(248,113,113,.2);font-size:12px;font-weight:700;min-width:220px;color:#fffbf4;animation:slideIn .3s}
+.toast{padding:12px 16px;border-radius:12px;background:rgba(33,34,28,.97);border:1px solid rgba(216,207,188,.2);font-size:12px;font-weight:700;min-width:220px;color:#fffbf4;animation:slideIn .3s}
 .toast.success{border-color:rgba(194,198,166,.3);color:#dce0c3}
 .toast.error{border-color:rgba(209,139,125,.3);color:#e2aaa0}
-.toast.info{border-color:rgba(248,113,113,.25);color:#ded9cb}
+.toast.info{border-color:rgba(216,207,188,.25);color:#ded9cb}
 @keyframes slideIn{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:none}}
 @keyframes adminRise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 
 @media(min-width:761px){
   .shell{display:grid;grid-template-columns:190px minmax(0,1fr);column-gap:22px;align-items:start}
   .topbar,.admin-intro{grid-column:1/-1}
-  .admin-nav{grid-column:1;grid-row:3 / span 7;align-self:start;top:100px;display:flex;flex-direction:column;overflow:visible;margin:0;padding:10px;border-radius:16px}
+  .admin-nav{grid-column:1;grid-row:3 / span 8;align-self:start;top:100px;display:flex;flex-direction:column;overflow:visible;margin:0;padding:10px;border-radius:16px}
   .admin-nav a{padding:11px 12px;border-radius:10px}
   .adm-bulk-bar,.stat-strip,.owner-card,.grid#tools,.section-card{grid-column:2}
   .stat-strip{margin-bottom:16px}.admin-intro{margin:18px 2px 14px}
@@ -213,8 +213,8 @@ img[src*="logo.png"], img[src*="guild-emblem"]{display:block!important;width:100
 <div id="login-screen">
     <div class="login-screen-inner"><div class="login-card">
         <div class="lg-head">
-            <div class="lg-ic"><img src="/assets/logo.png" alt="9X~ItZ GLORY"></div>
-            <div><div class="lg-title">ADMIN / OWNER</div><div class="lg-sub">9X~ItZ GLORY • Master Access</div></div>
+            <div class="lg-ic"><img src="/assets/logo.png" alt="DEV ARKA GLORY"></div>
+            <div><div class="lg-title">ADMIN / OWNER</div><div class="lg-sub">DEV ARKA GLORY • Master Access</div></div>
         </div>
         <form onsubmit="submitPw(event)">
             <div class="lg-field"><i class="fa-solid fa-lock"></i>
@@ -232,10 +232,11 @@ img[src*="logo.png"], img[src*="guild-emblem"]{display:block!important;width:100
 <div class="shell">
     <div class="topbar">
         <div class="tb-left">
-            <div class="tb-ic"><img src="/assets/logo.png" alt="9X~ItZ GLORY"></div>
+            <div class="tb-ic"><img src="/assets/logo.png" alt="DEV ARKA
+ GLORY"></div>
             <div>
                 <div class="tb-name">ADMIN PANEL <span class="role-badge" id="adm-role-badge">ADMIN</span></div>
-                <div class="tb-sub">9X~ItZ GLORY • Master Control</div>
+                <div class="tb-sub">DEV ARKA GLORY • Master Control</div>
             </div>
         </div>
         <div class="tb-actions">
@@ -245,9 +246,9 @@ img[src*="logo.png"], img[src*="guild-emblem"]{display:block!important;width:100
         </div>
     </div>
 
-    <div class="admin-intro"><div><div class="intro-kicker">9X~ItZ GLORY · ADMINISTRATION</div><div class="intro-title">Welcome to your control room</div><div class="intro-copy">Manage users, credits, notices, and launches from one place.</div></div><div class="admin-tools"><input id="admin-search" class="admin-search" type="search" placeholder="Search users, coupons, history…" aria-label="Search admin records"><button class="btn btn-gold" id="refresh-admin" type="button" onclick="manualRefreshAdmin()"><i class="fa-solid fa-rotate"></i> Refresh data</button></div></div>
+    <div class="admin-intro"><div><div class="intro-kicker">DEV ARKA GLORY · ADMINISTRATION</div><div class="intro-title">Welcome to your control room</div><div class="intro-copy">Manage users, credits, proxies, engine tuning, and launches from one place.</div></div><div class="admin-tools"><input id="admin-search" class="admin-search" type="search" placeholder="Search users, coupons, history…" aria-label="Search admin records"><button class="btn btn-gold" id="refresh-admin" type="button" onclick="manualRefreshAdmin()"><i class="fa-solid fa-rotate"></i> Refresh data</button></div></div>
 
-    <nav class="admin-nav" aria-label="Admin sections"><a class="active" href="#overview"><i class="fa-solid fa-chart-pie"></i>Overview</a><a id="nav-owner-link" href="#owner-signup-card" style="display:none"><i class="fa-solid fa-crown"></i>Owner Limits</a><a href="#squads"><i class="fa-solid fa-server"></i>Live Squads</a><a href="#logs"><i class="fa-solid fa-terminal"></i>Live Logs</a><a href="#tools"><i class="fa-solid fa-wand-magic-sparkles"></i>Quick tools</a><a href="#engine"><i class="fa-solid fa-sliders"></i>Engine</a><a href="#coupons"><i class="fa-solid fa-ticket"></i>Coupons</a><a href="#users"><i class="fa-solid fa-users"></i>Users</a><a href="#history"><i class="fa-solid fa-clock-rotate-left"></i>History</a></nav>
+    <nav class="admin-nav" aria-label="Admin sections"><a class="active" href="#overview"><i class="fa-solid fa-chart-pie"></i>Overview</a><a id="nav-owner-link" href="#owner-signup-card" style="display:none"><i class="fa-solid fa-crown"></i>Owner Limits</a><a href="#squads"><i class="fa-solid fa-server"></i>Live Squads</a><a href="#proxies"><i class="fa-solid fa-network-wired"></i>Proxies</a><a href="#logs"><i class="fa-solid fa-terminal"></i>Live Logs</a><a href="#tools"><i class="fa-solid fa-wand-magic-sparkles"></i>Quick tools</a><a href="#engine"><i class="fa-solid fa-sliders"></i>Engine</a><a href="#coupons"><i class="fa-solid fa-ticket"></i>Coupons</a><a href="#users"><i class="fa-solid fa-users"></i>Users</a><a href="#history"><i class="fa-solid fa-clock-rotate-left"></i>History</a></nav>
 
     <div class="adm-bulk-bar">
         <button class="adm-chip-btn gold" type="button" onclick="bulkAction('sync_guilds')"><i class="fa-solid fa-arrows-rotate"></i>Sync All Guilds</button>
@@ -304,6 +305,31 @@ img[src*="logo.png"], img[src*="guild-emblem"]{display:block!important;width:100
         <div class="scroll" id="squads-box" style="max-height:300px"><div class="empty"><i class="fa-solid fa-server"></i>Loading squads...</div></div>
     </div>
 
+    <div class="card section-card" id="proxies">
+        <div class="card-head" style="justify-content:space-between;flex-wrap:wrap;gap:8px">
+            <div style="display:flex;align-items:center;gap:10px"><div class="card-ic"><i class="fa-solid fa-network-wired"></i></div><div class="card-title">Guest Generator Proxies (429 Bypass)</div></div>
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+                <span id="prx-cd-status" style="font:700 10.5px JetBrains Mono,monospace;color:#6ee7b7">Direct-IP Ready</span>
+                <span id="prx-count" style="font:800 10.5px JetBrains Mono,monospace;padding:3px 9px;border-radius:999px;background:rgba(226,192,109,.12);border:1px solid rgba(226,192,109,.3);color:#ecd084">0 proxies</span>
+            </div>
+        </div>
+        <div class="card-body">
+            <div class="info">
+                <i class="fa-solid fa-shield-halved"></i>
+                <div>Paste 1 proxy per line to bypass Garena <b>429 Rate Limits</b> &amp; speed up 4-bot generation. Supported: <code>ip:port</code>, <code>ip:port:user:pass</code>, or <code>http://user:pass@ip:port</code>.</div>
+            </div>
+            <div class="field">
+                <label>Rotating HTTP/HTTPS Proxies (1 per line)</label>
+                <textarea id="prx-list" style="font-family:'JetBrains Mono',monospace;font-size:12px;min-height:110px" placeholder="http://user:pass@1.2.3.4:8080&#10;5.6.7.8:3128&#10;9.10.11.12:8000:myuser:mypass"></textarea>
+            </div>
+            <div class="adm-acts" style="justify-content:space-between">
+                <button class="btn btn-gold" type="button" onclick="saveProxies()"><i class="fa-solid fa-floppy-disk"></i> Save Proxies</button>
+                <button class="btn btn-danger" type="button" onclick="clearProxies()"><i class="fa-solid fa-trash"></i> Clear All</button>
+            </div>
+            <div id="prx-msg" class="msg"></div>
+        </div>
+    </div>
+
     <div class="grid" id="tools">
         <div class="card" id="notices">
             <div class="card-head"><div class="card-ic"><i class="fa-solid fa-bullhorn"></i></div><div class="card-title">Create Notice (Site-wide)</div></div>
@@ -343,14 +369,14 @@ img[src*="logo.png"], img[src*="guild-emblem"]{display:block!important;width:100
         <div class="card" id="engine">
             <div class="card-head"><div class="card-ic"><i class="fa-solid fa-sliders"></i></div><div class="card-title">Engine Live Tuning</div></div>
             <div class="card-body">
-                <div class="info"><i class="fa-solid fa-bolt"></i><div>Adjust parallel limits &amp; timeouts live without restarting the server. Set <b>0</b> for unlimited parallel matches.</div></div>
+                <div class="info"><i class="fa-solid fa-bolt"></i><div>Saved to <code>settings.json</code> and persisted across restarts. Keep Max Parallel at <b>0</b> (unlimited) and Idle at <b>15s</b> for maximum glory speed.</div></div>
                 <div class="eng-grid">
                     <div class="field"><label>Max Parallel Matches (0=Unlimited)</label><input id="eng-conc" type="number" min="0" max="100" value="0"></div>
-                    <div class="field"><label>Match Idle Timeout (sec)</label><input id="eng-idle" type="number" min="8" max="300" value="22"></div>
-                    <div class="field"><label>Search Timeout (sec)</label><input id="eng-search" type="number" min="15" max="180" value="45"></div>
+                    <div class="field"><label>Match Idle Timeout (sec)</label><input id="eng-idle" type="number" min="8" max="300" value="15"></div>
+                    <div class="field"><label>Search Timeout (sec)</label><input id="eng-search" type="number" min="15" max="180" value="28"></div>
                     <div class="field"><label>Token Cache TTL (sec)</label><input id="eng-ttl" type="number" min="300" max="43200" value="21600"></div>
                 </div>
-                <button class="btn btn-gold" style="width:100%;justify-content:center" onclick="saveEngineSettings()"><i class="fa-solid fa-check"></i> Apply Settings Live</button>
+                <button class="btn btn-gold" style="width:100%;justify-content:center" onclick="saveEngineSettings()"><i class="fa-solid fa-check"></i> Apply &amp; Save Live</button>
                 <div id="eng-msg" class="msg"></div>
             </div>
         </div>
@@ -413,7 +439,7 @@ img[src*="logo.png"], img[src*="guild-emblem"]{display:block!important;width:100
 <div id="adm-pop-bg" style="position:fixed;inset:0;z-index:9500;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(6,7,6,.68);backdrop-filter:blur(14px)">
     <div id="adm-pop-card" style="width:min(390px,100%);padding:22px 20px 18px;border-radius:18px;background:linear-gradient(155deg,rgba(38,40,33,.92),rgba(16,17,14,.96));backdrop-filter:blur(26px);border:1px solid rgba(255,255,255,.15);box-shadow:0 30px 85px rgba(0,0,0,.65),inset 0 1px rgba(255,255,255,.14)">
         <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px">
-            <div style="width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-size:15px;flex-shrink:0;background:rgba(239,68,68,.14);border:1px solid rgba(239,68,68,.3);color:#ecd084" id="adm-pop-ic"><i class="fa-solid fa-shield-halved"></i></div>
+            <div style="width:38px;height:38px;border-radius:11px;display:grid;place-items:center;font-size:15px;flex-shrink:0;background:rgba(226,192,109,.14);border:1px solid rgba(226,192,109,.3);color:#ecd084" id="adm-pop-ic"><i class="fa-solid fa-shield-halved"></i></div>
             <div>
                 <div style="font-size:9.5px;font-weight:700;letter-spacing:.9px;text-transform:uppercase;color:#858b7f">Admin Control</div>
                 <div style="font-size:15px;font-weight:800;color:#fffbf4;margin-top:2px" id="adm-pop-tt">Confirm Action</div>
@@ -502,6 +528,61 @@ async function saveOwnerSignupCredits(){
     }catch(e){ toast("Network error", "error"); }
 }
 
+async function loadProxies(){
+    try{
+        const r = await fetch("/api/admin/proxies");
+        const d = await r.json();
+        if(!d.ok) return;
+        const cntEl = document.getElementById("prx-count");
+        const boxEl = document.getElementById("prx-list");
+        const cdEl = document.getElementById("prx-cd-status");
+        if(cntEl) cntEl.innerText = `${d.count || 0} prox${Number(d.count||0)===1?"y":"ies"}`;
+        if(boxEl && document.activeElement !== boxEl) boxEl.value = d.proxies || "";
+        if(cdEl && d.status){
+            if(Number(d.count||0) > 0){
+                cdEl.style.color = "#6ee7b7";
+                cdEl.innerText = `Proxy Rotation Active (${d.count})`;
+            } else if(d.status.cooling_down){
+                cdEl.style.color = "#fca5a5";
+                cdEl.innerText = `Direct-IP 429 Cooldown (${d.status.remaining}s)`;
+            } else {
+                cdEl.style.color = "#ecd084";
+                cdEl.innerText = "Direct-IP Sequential";
+            }
+        }
+    }catch(e){}
+}
+
+async function saveProxies(){
+    const box = document.getElementById("prx-list");
+    const msg = document.getElementById("prx-msg");
+    msg.className = "msg";
+    try{
+        const r = await fetch("/api/admin/proxies", {
+            method:"POST",
+            headers:{"Content-Type":"application/json"},
+            body: JSON.stringify({proxies: box ? box.value : ""})
+        });
+        const d = await r.json();
+        if(d.ok){
+            msg.className = "msg ok";
+            msg.innerText = `✅ Saved ${d.count} valid proxy(s)!`;
+            toast(`Saved ${d.count} proxies`, "success");
+            loadProxies();
+        } else {
+            msg.className = "msg err";
+            msg.innerText = "❌ " + (d.error || "Failed");
+        }
+    }catch(e){ toast("Network error", "error"); }
+}
+
+async function clearProxies(){
+    if(!(await adminConfirm("Clear Proxies", "Remove all configured proxies and fall back to Direct-IP?"))) return;
+    const box = document.getElementById("prx-list");
+    if(box) box.value = "";
+    await saveProxies();
+}
+
 async function submitPw(e){
     e.preventDefault();
     const pw = document.getElementById("pw").value;
@@ -535,7 +616,7 @@ function showAdminContent(){
 }
 
 async function refreshAll(){
-    loadStats(); loadSquads(); loadLogs(); loadEngineSettings(); loadCoupons(); loadUsers(); loadNotices(); loadHistory();
+    loadStats(); loadSquads(); loadProxies(); loadLogs(); loadEngineSettings(); loadCoupons(); loadUsers(); loadNotices(); loadHistory();
     if(_isOwner) loadOwnerSignupCredits();
 }
 
@@ -669,15 +750,15 @@ async function loadEngineSettings(){
 async function saveEngineSettings(){
     const payload = {
         max_concurrent_matches: parseInt(document.getElementById("eng-conc").value || "0", 10),
-        match_idle_timeout: parseFloat(document.getElementById("eng-idle").value || "22"),
-        match_search_timeout: parseFloat(document.getElementById("eng-search").value || "45"),
+        match_idle_timeout: parseFloat(document.getElementById("eng-idle").value || "15"),
+        match_search_timeout: parseFloat(document.getElementById("eng-search").value || "28"),
         token_cache_ttl: parseInt(document.getElementById("eng-ttl").value || "21600", 10),
     };
     const msg = document.getElementById("eng-msg");
     try{
         const r = await fetch("/api/admin/settings", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify(payload)});
         const d = await r.json();
-        if(d.ok){ msg.className="msg ok"; msg.innerText="Settings applied live!"; toast("Engine settings updated", "success"); }
+        if(d.ok){ msg.className="msg ok"; msg.innerText="Settings saved & applied live!"; toast("Engine settings saved", "success"); }
         else { msg.className="msg err"; msg.innerText=d.error||"Failed"; }
     }catch(e){ toast("Network error", "error"); }
 }
@@ -966,63 +1047,5 @@ document.getElementById("pw-toggle").addEventListener("click",()=>{
     password.type=visible?"text":"password";button.setAttribute("aria-pressed",String(visible));button.setAttribute("aria-label",visible?"Hide password":"Show password");button.innerHTML=visible?'<i class="fa-solid fa-eye-slash"></i>':'<i class="fa-solid fa-eye"></i>';
 });
 </script>
-
-<style id="itz-pro-design">
-  .topbar{
-    background:rgba(14,7,9,.86)!important;
-    backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important;
-    border-bottom:1px solid rgba(239,68,68,.28)!important;
-    box-shadow:0 8px 30px rgba(0,0,0,.45)!important;
-  }
-  .tb-logo,.logo,.logo-box,.tb-ic,.lg-ic{
-    border:1.5px solid rgba(239,68,68,.55)!important;
-    box-shadow:0 0 18px rgba(239,68,68,.38)!important;
-  }
-  .tb-brand span,.brand h1 span{
-    background:linear-gradient(90deg,#ff6b6b,#ef4444,#fca5a5);
-    -webkit-background-clip:text;-webkit-text-fill-color:transparent;
-  }
-  .card,.panel,.section-card,.stat-box,.buy-banner{
-    background:rgba(16,8,10,.80)!important;
-    backdrop-filter:blur(14px)!important;-webkit-backdrop-filter:blur(14px)!important;
-    border:1px solid rgba(239,68,68,.22)!important;
-    border-radius:18px!important;
-    box-shadow:0 14px 38px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.06)!important;
-  }
-  .field input,.field select,input,select{
-    background:rgba(9,4,5,.88)!important;
-    border:1px solid rgba(255,255,255,.12)!important;
-    border-radius:12px!important;
-    transition:border-color .2s,box-shadow .2s!important;
-  }
-  .field input:focus,.field select:focus,input:focus,select:focus{
-    border-color:#ef4444!important;
-    box-shadow:0 0 0 3px rgba(239,68,68,.22)!important;
-    outline:none!important;
-  }
-  .launch-btn,.btn-primary,.btn-gold,button[type="submit"]{
-    background:linear-gradient(135deg,#ef4444 0%,#b91c1c 100%)!important;
-    color:#fff!important;
-    border:1px solid rgba(255,160,160,.28)!important;
-    border-radius:14px!important;
-    box-shadow:0 8px 24px rgba(239,68,68,.38)!important;
-    font-weight:800!important;letter-spacing:.4px!important;
-    transition:transform .15s,box-shadow .2s!important;
-  }
-  .launch-btn:active,.btn-primary:active,button[type="submit"]:active{
-    transform:scale(.98)!important;
-  }
-  .bottom-nav,.bnav{
-    background:rgba(14,7,9,.90)!important;
-    backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important;
-    border-top:1px solid rgba(239,68,68,.26)!important;
-  }
-  /* Compact floating Telegram button on mobile so it never blocks Launch button */
-  .GUILD,.TOM,.tg-support{
-    right:12px!important;bottom:76px!important;
-    transform:scale(.84);transform-origin:bottom right;
-    box-shadow:0 8px 24px rgba(0,0,0,.55)!important;
-  }
-</style>
 </body>
 </html>
